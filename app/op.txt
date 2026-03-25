@@ -1,0 +1,9 @@
+Kind: { Val: 
+Kind: STRING Val: name
+Kind: : Val: 
+Kind: STRING Val: Doja
+Kind: , Val: 
+Kind: STRING Val: age
+Kind: : Val: 
+Kind: NUMBER Val: 25
+Kind: } Val: 
